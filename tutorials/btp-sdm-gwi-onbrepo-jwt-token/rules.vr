@@ -1,0 +1,11 @@
+
+[VALIDATE_5]
+###Rule
+http-status-check
+
+###Question
+If your response is successful, what is the response status code you receive? 
+
+###Match
+@stored-in-ims
+[VALIDATE_5]

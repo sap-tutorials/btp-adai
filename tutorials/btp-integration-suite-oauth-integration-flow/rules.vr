@@ -1,0 +1,13 @@
+[VALIDATE_9]
+
+###Rule
+multiple-choice
+
+###Question
+A service instance defines how an SAP BTP service can be accessed.
+
+###Match
+@stored-in-ims
+[ ] True
+[ ] False
+[VALIDATE_9]
