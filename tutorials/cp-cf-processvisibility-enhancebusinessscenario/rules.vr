@@ -1,0 +1,12 @@
+[VALIDATE_5]
+###Rule
+single-choice
+
+###Question
+Can you activate a visibility scenario without enhancing it?
+
+###Match
+@stored-in-ims
+[ ] Yes
+[ ] No
+[VALIDATE_5]

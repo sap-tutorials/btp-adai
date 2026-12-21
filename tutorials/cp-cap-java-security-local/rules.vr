@@ -1,0 +1,28 @@
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+What kind of HTTP authentication is used for testing the application locally?
+
+###Match
+@stored-in-ims
+[ ] Form Authentication
+[ ] Two Factor Authentication
+[ ] Basic Authentication
+[ ] Bearer Authentication
+[VALIDATE_3]
+
+[VALIDATE_4]
+###Rule
+single-choice
+
+###Question
+Which user has the administrator role?
+
+###Match
+@stored-in-ims
+[ ] Klaus Sussard
+[ ] Mia Bonnellac
+[ ] Sabine Autumnpike
+[VALIDATE_4]

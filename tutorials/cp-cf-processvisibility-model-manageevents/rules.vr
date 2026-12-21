@@ -1,0 +1,14 @@
+[VALIDATE_2]
+###Rule
+multiple-choice
+
+###Question
+Which of the following attributes can be used to filter the events in the Event Acquisition application?
+
+###Match
+@stored-in-ims
+[ ] Event Type
+[ ] Process definition ID
+[ ] Scenario instance Name
+[ ] Scenario definition Name
+[VALIDATE_2]

@@ -1,0 +1,13 @@
+[VALIDATE_2]
+###Rule
+multiple-choice
+
+###Question
+A set of rules can be grouped as a,
+
+###Match
+@stored-in-ims
+[ ] Ruleset
+[ ] Data Object
+[ ] Rule Service
+[VALIDATE_2]

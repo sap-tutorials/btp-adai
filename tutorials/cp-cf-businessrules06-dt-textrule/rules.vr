@@ -1,0 +1,13 @@
+[VALIDATE_2]
+###Rule
+multiple-choice
+
+###Question
+Which of the following entities holds the decision logic of the project?
+
+###Match
+@stored-in-ims
+[ ] Rules
+[ ] Attributes
+[ ] Value Help
+[VALIDATE_2]

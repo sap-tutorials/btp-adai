@@ -1,0 +1,13 @@
+[VALIDATE_2]
+###Rule
+multiple-choice
+
+###Question
+For which of the following entities, can you configure value help?
+
+###Match
+@stored-in-ims
+[ ] Data Objects
+[ ] Attributes
+[ ] Rule Services
+[VALIDATE_2]

@@ -1,0 +1,13 @@
+[VALIDATE_2]
+###Rule
+multiple-choice
+
+###Question
+What is the purpose of using the Process Workspace application?
+
+###Match
+@stored-in-ims
+[ ] You can view the events that have been acquired by process visibility
+[ ] You can manage the activated business scenarios
+[ ] You can track processes in real-time, analyze performance indicators, and view detailed information about an instance
+[VALIDATE_2]

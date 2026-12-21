@@ -1,0 +1,13 @@
+[VALIDATE_2]
+###Rule
+multiple-choice
+
+###Question
+What happens after you start a new instance of the workflow?
+
+###Match
+@stored-in-ims
+[ ] A new scenario is created
+[ ] A new task is added in the My Inbox tile
+[ ] A new tile gets created
+[VALIDATE_2]

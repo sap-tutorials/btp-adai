@@ -1,0 +1,13 @@
+[VALIDATE_4]
+###Rule
+multiple-choice
+
+###Question
+How do you determine the OAuth 2.0 parameters required for configuring the environment on SAP API Business Hub?
+
+###Match
+@stored-in-ims
+[ ] From the service keys of business rules service instance
+[ ] From the project in Manage Rules Project application
+[ ] From the rule service ID
+[VALIDATE_4]
