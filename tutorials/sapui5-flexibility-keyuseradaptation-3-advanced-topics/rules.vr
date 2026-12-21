@@ -1,0 +1,29 @@
+[VALIDATE_1]
+###Rule
+multiple-choice
+
+###Question
+Regarding views, select the correct statements:
+
+###Match
+@stored-in-ims
+[ ] If I create a new view as a key user and activate a new version, the views created by end users will be deleted.
+[ ] As a key user I can make the views I create available to all end users.
+[ ] In some applications, the Standard view cannot be changed. But it is always possible to create a new view and make it the default view.
+[ ] Only filters and their values can be changed in SAPUI5 Fiori elements applications.
+[VALIDATE_1]
+
+[VALIDATE_3]
+###Rule
+multiple-choice
+
+###Question
+Remembering everything you've learned so far, select the correct statements:
+
+###Match
+@stored-in-ims
+[ ] Changes saved as draft are not visible to end users. Only an activated version is visible to end users.
+[ ] If I add a custom field to the underlying data model of an app, the correct way to make it visible in the app is using embedded content.
+[ ] When embedding content, the parameters used in the URL will always have the same value no matter what data is loaded.
+[ ] Not every key user adaptation action is available for every control. For example, it might not be possible to hide a certain button if it is critical for the app functionality.
+[VALIDATE_3]

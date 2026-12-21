@@ -1,0 +1,15 @@
+
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+Which technology will you use to create the Luigi Core app?
+
+###Match
+@stored-in-ims
+[ ] React
+[ ] Webpack
+[ ] UI5
+[ ] Babel
+[VALIDATE_2]

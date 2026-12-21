@@ -1,0 +1,14 @@
+
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+Which Luigi parameter contains the link to your micro-frontend?
+
+###Match
+@stored-in-ims
+[ ] pathSegment
+[ ] label
+[ ] viewUrl
+[VALIDATE_3]

@@ -1,0 +1,11 @@
+
+[VALIDATE_9]
+###Rule
+exact-match
+
+###Question
+In your Luigi configuration, what is the viewUrl of the "Product Detail" view? (For example, the viewUrl of the "Products" view is /app.html#/products).
+
+###Match
+@stored-in-ims
+[VALIDATE_9]

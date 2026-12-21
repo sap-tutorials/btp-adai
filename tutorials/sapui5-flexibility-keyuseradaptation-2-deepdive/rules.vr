@@ -1,0 +1,29 @@
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+Imagine that your application has an "Edit Contact" button which opens a dialog containing a form with different fields like "First Name" and "Last Name". You want to add new fields to this dialog. How do you proceed?
+
+###Match
+@stored-in-ims
+[ ] I can't do it, because when the dialog is opened I can't start key user adaptation.
+[ ] During key user adaptation, I right-click on the "Edit Contact" button and choose "Adapt Dialog" on the context menu.
+[ ] During key user adaptation, I switch off the Adaptation Mode toggle to enter navigation mode, click on the "Edit Contact" button to open the dialog, switch the Adaptation Mode toggle back on and add the new fields to the dialog.
+[ ] I press the "Edit Contact" button and quickly start key user adaptation before the dialog comes up.
+[VALIDATE_3]
+
+[VALIDATE_4]
+###Rule
+multiple-choice
+
+###Question
+What is true regarding UI changes and where they should be created?
+
+###Match
+@stored-in-ims
+[ ] If I create UI changes for the same application in different systems I can cause errors due to dependency between changes.
+[ ] UI changes for the same application can be created in different systems because they are always independent of each other.
+[ ] UI changes should be created in the production system, because that is where the end users will interact with the application.
+[ ] UI changes are like other software changes - they should be properly validated (e.g. in a quality system) before they are rolled out to all users.
+[VALIDATE_4]

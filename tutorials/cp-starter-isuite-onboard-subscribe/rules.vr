@@ -1,0 +1,14 @@
+[VALIDATE_4]
+###Rule
+multiple-choice
+
+###Question
+Which of the following phrases rightly define a “Booster”?
+
+###Match
+@stored-in-ims
+[ ] access from the subaccount overview page
+[ ] guided and interactive steps
+[ ] helps you to select, configure, and consume services
+[ ] has no specific goal attached to it
+[VALIDATE_4]
