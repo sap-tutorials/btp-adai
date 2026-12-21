@@ -1,0 +1,15 @@
+
+[VALIDATE_21]
+###Rule
+multiple-choice
+
+###Question
+Where can you define a value mapping?
+
+###Match
+@stored-in-ims
+[ ] Define Interfaces
+[ ] Specify Interface Engines
+[ ] Define Structure Mappings
+[ ] Interface Monitor
+[VALIDATE_21]

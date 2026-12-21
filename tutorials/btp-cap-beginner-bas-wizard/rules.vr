@@ -1,0 +1,57 @@
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+Select the port your service is listening on:
+
+###Match
+@stored-in-ims
+[ ] 8181
+[ ] 9999
+[ ] 4004
+[VALIDATE_3]
+
+
+[VALIDATE_2]
+###Rule
+multiple-choice
+
+###Question
+Which folders does your new project have?
+
+###Match
+@stored-in-ims
+[ ] app
+[ ] db
+[ ] srv
+[ ] fiori
+[VALIDATE_2]
+
+
+[VALIDATE_6]
+###Rule
+multiple-choice
+
+###Question
+Which databases does `cds deploy` support? Use the following command in the terminal to get some help: `cds help deploy`
+
+###Match
+@stored-in-ims
+[ ] SAP HANA
+[ ] H2
+[ ] SQLite
+[ ] DB2
+[VALIDATE_6]
+
+
+[VALIDATE_7]
+###Rule
+exact-match
+
+###Question
+Enter the command you can use to run and restart your application on file changes. Use the following command in the terminal to get some help: `cds ?`
+
+###Match
+@stored-in-ims
+[VALIDATE_7]

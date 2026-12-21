@@ -1,0 +1,14 @@
+[VALIDATE_4]
+###Rule
+single-choice
+
+###Question
+From which account do you subscribe to SAP Business Application Studio?
+
+###Match
+@stored-in-ims
+[ ] Global Account
+[ ] Cloud Foundry Space
+[ ] Subaccount
+[ ] Git Source Code Management System
+[VALIDATE_4]

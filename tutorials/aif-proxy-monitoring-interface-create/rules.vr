@@ -1,0 +1,15 @@
+
+[VALIDATE_17]
+###Rule
+multiple-choice
+
+###Question
+What kind of service provider was used for the proxy?
+
+###Match
+@stored-in-ims
+[ ] Existing ABAP Object (Inside Out)
+[ ] Backend
+[ ] Enterprise Service Repository
+[ ] External WSDL/Schema
+[VALIDATE_17]

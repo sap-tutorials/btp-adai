@@ -1,0 +1,14 @@
+[VALIDATE_18]
+###Rule
+multiple-choice
+
+###Question
+Why do you need to select the flag for "Use temporary message store" in the RFC configuration?
+
+###Match
+@stored-in-ims
+[ ] To monitor successful messages
+[ ] To display the message payload
+[ ] To monitor erroneous messages
+[ ] To monitor the messages in the SAP Fiori app
+[VALIDATE_18]

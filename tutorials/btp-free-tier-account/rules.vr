@@ -1,0 +1,13 @@
+[VALIDATE_11]
+
+###Rule
+multiple-choice
+
+###Question
+The free tier model for SAP BTP allows you to easily upgrade to paid service plans without losing prior work.
+
+###Match
+@stored-in-ims
+[ ] True
+[ ] False
+[VALIDATE_11]

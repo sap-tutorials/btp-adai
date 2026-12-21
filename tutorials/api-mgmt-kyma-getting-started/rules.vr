@@ -1,0 +1,29 @@
+[VALIDATE_1]
+###Rule
+multiple-choice
+
+###Question
+Which role is required to create a service instance of API Management, API Portal?
+
+###Match
+@stored-in-ims
+[ ] APIPortal.Guest
+[ ] APIPortal.Administrator
+[ ] APIManagement.Selfservice.Administrator
+[ ] AuthGroup.API.Admin
+[VALIDATE_1]
+
+[VALIDATE_2]
+###Rule
+multiple-choice
+
+###Question
+Which role is required to create a service instance of API Management, API Business Hub Enterprise?
+
+###Match
+@stored-in-ims
+[ ] APIPortal.Service.CatalogIntegration
+[ ] AuthGroup.API.Admin
+[ ] APIManagement.Selfservice.Administrator
+[ ] APIPortal.Administrator
+[VALIDATE_2]

@@ -1,0 +1,13 @@
+[VALIDATE_5]
+###Rule
+multiple-choice
+
+###Question
+What is the Project Overview?
+
+###Match
+@stored-in-ims
+[ ] A file tree containing all the project files and folders.
+[ ] A semantic view of the application.
+[ ] The tool from which you run your application.
+[VALIDATE_5]
