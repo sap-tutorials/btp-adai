@@ -1,0 +1,13 @@
+
+[VALIDATE_6]
+###Rule
+single-choice
+
+###Question
+What are valid keyboard shortcuts to open the command palette?
+
+###Match
+@stored-in-ims
+[ ] `CTRL+Shift+?` and F12
+[ ] `CTRL+Shift+P` and F1 and `CTRL+P` and then type `>`
+[VALIDATE_6]

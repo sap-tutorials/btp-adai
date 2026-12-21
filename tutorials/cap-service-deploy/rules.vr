@@ -1,0 +1,15 @@
+[VALIDATE_3]
+###Rule
+multiple-choice
+
+###Question
+Which entities are served by the catalog service?
+
+###Match
+@stored-in-ims
+[ ] Authors
+[ ] Books
+[ ] Countries
+[ ] Orders
+[ ] Stock
+[VALIDATE_3]

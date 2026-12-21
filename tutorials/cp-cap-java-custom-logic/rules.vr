@@ -1,0 +1,28 @@
+
+[VALIDATE_1]
+###Rule
+single-choice
+
+###Question
+Does the method name of a custom event handler matter?
+
+###Match
+@stored-in-ims
+[ ] Yes, that's how the CAP Java SDK identifies which method to call.
+[ ] No, it doesn't matter. The ServiceName annotation at class level, the event, entity name and the @Before/@On/@After annotation help the CAP Java SDK to identify the handling method.
+[VALIDATE_1]
+
+
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+Which HTTP method is used to execute an OData insert operation?
+
+###Match
+@stored-in-ims
+[ ] HTTP GET
+[ ] HTTP INSERT
+[ ] HTTP POST
+[VALIDATE_3]

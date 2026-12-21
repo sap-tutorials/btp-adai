@@ -1,0 +1,13 @@
+[VALIDATE_9]
+###Rule
+single-choice
+
+###Question
+You can only GET books and authors, but modifications won't work. Why is that? The response to your request helps you answer this question.
+
+###Match
+@stored-in-ims
+[ ] You haven't added any custom logic to support modifications.
+[ ] You have set both entities to "@readonly".
+[ ] The service isn't working as expected.
+[VALIDATE_9]
