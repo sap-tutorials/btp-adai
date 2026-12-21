@@ -1,0 +1,58 @@
+[VALIDATE_1]
+###Rule
+single-choice
+
+###Question
+This step mentions two dev space states. Which of the following states can a dev space have?
+
+###Match
+@stored-in-ims
+[ ] ADDING
+[ ] REMOVING
+[ ] STOPPED
+[ ] EXECUTING
+[VALIDATE_1]
+
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+This tutorial shows how to use a template to start SAP Fiori app development. What other option is available in SAP Business Application Studio to create an SAP Fiori app?
+
+###Match
+@stored-in-ims
+[ ] Yeoman template
+[ ] cds init
+[ ] npm install
+[ ] git push
+[VALIDATE_2]
+
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+What is ES5?
+
+###Match
+@stored-in-ims
+[ ] SAP Gateway demo system
+[ ] OData endpoint
+[ ] SAP software development kit
+[ ] High fidelity UX designer tool
+[VALIDATE_3]
+
+[VALIDATE_4]
+###Rule
+single-choice
+
+###Question
+To where is your application deployed?
+
+###Match
+@stored-in-ims
+[ ] SAP BTP, Neo environment
+[ ] SAP BTP, ABAP environment
+[ ] SAP BTP, Cloud Foundry environment
+[VALIDATE_4]

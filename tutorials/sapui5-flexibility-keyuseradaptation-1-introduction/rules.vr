@@ -1,0 +1,14 @@
+[VALIDATE_1]
+###Rule
+single-choice
+
+###Question
+In the SAP Fiori launchpad, where do you have to look for the Adapt UI option?
+
+###Match
+@stored-in-ims
+[ ] There is no such option.
+[ ] It's in the Settings menu.
+[ ] The location always changes.
+[ ] It's in the user actions menu.
+[VALIDATE_1]

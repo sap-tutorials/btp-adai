@@ -1,0 +1,13 @@
+[VALIDATE_5]
+###Rule
+single-choice
+
+###Question
+Which application do you use to view the imported business scenario?
+
+###Match
+@stored-in-ims
+[ ] Configure Visibility Scenarios
+[ ] Event Acquisition
+[ ] Process Workspace
+[VALIDATE_5]

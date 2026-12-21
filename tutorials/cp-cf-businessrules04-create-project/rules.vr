@@ -1,0 +1,13 @@
+[VALIDATE_3]
+###Rule
+multiple-choice
+
+###Question
+Where do you create projects to author business rules?
+
+###Match
+@stored-in-ims
+[ ] SAP Cloud Platform Cockpit
+[ ] Application Router
+[ ] Manage Rule Projects application
+[VALIDATE_3]

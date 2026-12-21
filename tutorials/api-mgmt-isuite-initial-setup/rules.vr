@@ -1,0 +1,29 @@
+[VALIDATE_1]
+###Rule
+single-choice
+
+###Question
+Which role should be assigned to the user to access Integration Suite?
+
+###Match
+@stored-in-ims
+[ ] APIPortal.Guest
+[ ] APIPortal.Administrator
+[ ] Integration_Provisioner
+[ ] AuthGroup.API.Admin
+[VALIDATE_1]
+
+[VALIDATE_4]
+###Rule
+single-choice
+
+###Question
+Which role is required to configure the API Management service in Integration Suite?
+
+###Match
+@stored-in-ims
+[ ] APIManagement.Selfservice.Administrator
+[ ] APIPortal.Administrator
+[ ] Integration_Provisioner
+[ ] AuthGroup.API.Admin
+[VALIDATE_4]

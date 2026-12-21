@@ -1,0 +1,13 @@
+[VALIDATE_4]
+###Rule
+multiple-choice
+
+###Question
+Which of the following integration packages are currently available?
+###Match
+@stored-in-ims
+[ ] Improve Tenant Operations
+[ ] Learn the Basics
+[ ] Handle Errors Gracefully
+[ ] Apply the Highest Security Standards
+[VALIDATE_4]

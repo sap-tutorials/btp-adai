@@ -1,0 +1,14 @@
+[VALIDATE_2]
+###Rule
+multiple-choice
+
+###Question
+Which of the following is used to search a scenario in the Monitor Scenarios application?
+
+###Match
+@stored-in-ims
+[ ] Scenario definition ID
+[ ] Process definition ID
+[ ] Scenario instance name
+[ ] Scenario definition name
+[VALIDATE_2]

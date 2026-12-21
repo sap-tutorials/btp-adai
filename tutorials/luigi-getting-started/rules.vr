@@ -1,0 +1,15 @@
+
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+Which part of the application can you configure using Luigi Client?
+
+###Match
+@stored-in-ims
+[ ] The top navigation
+[ ] The side navigation
+[ ] The micro frontend
+[ ] The login page
+[VALIDATE_3]

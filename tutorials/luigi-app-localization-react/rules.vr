@@ -1,0 +1,14 @@
+
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+What is the name of the file used to configure Luigi?
+
+###Match
+@stored-in-ims
+[ ] luigi-config.js
+[ ] luigiconfiguration.js
+[ ] luigi-config.yaml
+[VALIDATE_3]

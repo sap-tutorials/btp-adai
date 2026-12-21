@@ -1,0 +1,14 @@
+
+[VALIDATE_1]
+###Rule
+single-choice
+
+###Question
+What is a dev space?
+
+###Match
+@stored-in-ims
+[ ] A folder in your workspace.
+[ ] A view in your workspace
+[ ] A preconfigured environment with the required tools and extensions tailored for a specific business scenario.
+[VALIDATE_1]

@@ -1,0 +1,16 @@
+
+[VALIDATE_6]
+###Rule
+multiple-choice
+
+###Question
+Expand the GWSAMPLE_BASIC API to see some of the collections. Which of the items below is in that list?
+
+###Match
+@stored-in-ims
+[ ] CompanySet
+[ ] ContactSet
+[ ] EmployeeSet
+[ ] ProductSet
+[ ] SalesOrderSet
+[VALIDATE_6]

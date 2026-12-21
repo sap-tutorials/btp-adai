@@ -1,0 +1,14 @@
+
+[VALIDATE_5]
+###Rule
+single-choice
+
+###Question
+By what abbreviation is internationalization/localization also known in Luigi?
+
+###Match
+@stored-in-ims
+[ ] l17n
+[ ] icn
+[ ] i18n
+[VALIDATE_5]

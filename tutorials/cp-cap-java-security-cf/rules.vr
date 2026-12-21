@@ -1,0 +1,26 @@
+[VALIDATE_4]
+###Rule
+single-choice
+
+###Question
+What credentials you use to access secured application deployed to SAP BTP?
+
+###Match
+@stored-in-ims
+[ ] Your SAP BTP account e-mail address and password
+[ ] Mocked user credentials
+[ ] User and password from SAP HANA database
+[VALIDATE_4]
+
+[VALIDATE_5]
+###Rule
+single-choice
+
+###Question
+Can you store a Postman collection in the public GitHub repository, share it with your colleagues or store it in the cloud services?
+
+###Match
+@stored-in-ims
+[ ] Yes, Postman does not store sensitive information at all.
+[ ] No, stored tokens can contain sensitive information or can be used by evil adversaries to gain access to important business data on your behalf.
+[VALIDATE_5]

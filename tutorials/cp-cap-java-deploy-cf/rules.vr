@@ -1,0 +1,13 @@
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+For what purposes the application manifest used for?
+
+###Match
+@stored-in-ims
+[ ] To specify platform services that your application requires.
+[ ] To specify version of CAP your application using.
+[ ] To specify credentials to the SAP HANA database.
+[VALIDATE_2]

@@ -1,0 +1,61 @@
+
+[VALIDATE_1]
+###Rule
+multiple-choice
+
+###Question
+Which services have you already created in the previous tutorial? (2 correct answers)
+
+###Match
+@stored-in-ims
+[ ] Admin
+[ ] Driver
+[ ] Catalog
+[ ] Flight
+[VALIDATE_1]
+
+
+[VALIDATE_7]
+###Rule
+single-choice
+
+###Question
+What are associations made for?
+
+###Match
+@stored-in-ims
+[ ] "Contained-in" relationships
+[ ] Expressing forward-declared JOINs
+[ ] Fostering interoperability
+[VALIDATE_7]
+
+
+[VALIDATE_8]
+###Rule
+single-choice
+
+###Question
+What annotation is used to enforce authentication and an admin user?
+
+###Match
+@stored-in-ims
+[ ] @(requires:'system-user')
+[ ] @(requires:'authenticated-user')
+[ ] @(requires:'admin')
+[VALIDATE_8]
+
+
+[VALIDATE_10]
+###Rule
+single-choice
+
+###Question
+Which file holds the service key of your SAP HANA Cloud instance?
+
+###Match
+@stored-in-ims
+[ ] package.json
+[ ] .hdiconfig
+[ ] mta.yaml
+[ ] .cdsrc-private.json
+[VALIDATE_10]

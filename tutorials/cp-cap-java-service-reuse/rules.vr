@@ -1,0 +1,14 @@
+
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+What technology is used to reuse services between different applications in CAP?
+
+###Match
+@stored-in-ims
+[ ] Maven
+[ ] npm
+[ ] file sharing
+[VALIDATE_2]

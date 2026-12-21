@@ -1,0 +1,28 @@
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+This tutorial shows how to use a UI wizard to start SAP Fiori app development. What other option is available in SAP Business Application Studio to create an SAP Fiori app?
+
+###Match
+@stored-in-ims
+[ ] Yeoman template
+[ ] cds init
+[ ] npm install
+[ ] git push
+[VALIDATE_3]
+
+
+[VALIDATE_6]
+###Rule
+single-choice
+
+###Question
+Will changes in the layout editor be reflected in the code editor?
+
+###Match
+@stored-in-ims
+[ ] Yes
+[ ] No
+[VALIDATE_6]

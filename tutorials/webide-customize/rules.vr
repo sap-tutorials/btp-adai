@@ -1,0 +1,30 @@
+[VALIDATE_5]
+###Rule
+single-choice
+
+###Question
+Which of the following is also an option for Code Editor Theme?
+
+###Match
+@stored-in-ims
+[ ] SAP Nimbus
+[ ] GitHub
+[ ] Today
+[ ] SAP Patio
+[VALIDATE_5]
+
+
+[VALIDATE_6]
+###Rule
+single-choice
+
+###Question
+Which of the following is NOT a feature available from SAP Web IDE?
+
+###Match
+@stored-in-ims
+[ ] Tools for ABAP Development
+[ ] IOT Application Enablement
+[ ] Workflow Editor
+[ ] Tools for Node.js Development
+[VALIDATE_6]

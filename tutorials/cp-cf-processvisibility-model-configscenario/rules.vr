@@ -1,0 +1,13 @@
+[VALIDATE_1]
+###Rule
+single-choice
+
+###Question
+After creating a scenario, what state does it get created in?
+
+###Match
+@stored-in-ims
+[ ] Active
+[ ] Draft
+[ ] De-active
+[VALIDATE_1]

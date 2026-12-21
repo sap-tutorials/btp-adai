@@ -1,0 +1,14 @@
+[VALIDATE_1]
+###Rule
+single-choice
+
+###Question
+In which state should a dev space be in order to enter it?
+
+###Match
+@stored-in-ims
+[ ] ERROR
+[ ] RUNNING
+[ ] STOPPED
+[ ] STARTING
+[VALIDATE_1]

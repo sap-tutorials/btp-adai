@@ -1,0 +1,15 @@
+[VALIDATE_1]
+###Rule
+single-choice
+
+###Question
+After running the booster, what service plan is used for SAP Build Code? 
+
+###Match
+@stored-in-ims
+[ ] free tier
+[ ] free trial
+[ ] free
+[ ] free test drive
+[ ] free test
+[VALIDATE_1]

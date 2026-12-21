@@ -1,0 +1,13 @@
+[VALIDATE_5]
+###Rule
+single-choice
+
+###Question
+What application do you use to view the imported events?
+
+###Match
+@stored-in-ims
+[ ] Monitor Scenarios
+[ ] Event Acquisition
+[ ] Process Workspace
+[VALIDATE_5]
